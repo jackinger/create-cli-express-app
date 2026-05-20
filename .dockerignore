@@ -1,0 +1,48 @@
+# ==================== Docker ====================
+.dockerignore
+Dockerfile
+Dockerfile.dev
+Dockerfile.pnpm
+docker-compose*.yml
+docker/mysql/
+
+# ==================== Node ====================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-store/
+
+# ==================== 测试 & 覆盖率 ====================
+coverage/
+.nyc_output/
+*.test.js
+*.spec.js
+tests/
+
+# ==================== 构建产物 ====================
+dist/
+build/
+
+# ==================== 环境 & 配置 ====================
+.env
+.env.local
+.env.*.local
+.env.production
+*.log
+
+# ==================== IDE ====================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ==================== Git ====================
+.git/
+.gitignore
+.gitattributes
+
+# ==================== 其他 ====================
+.DS_Store
+Thumbs.db
